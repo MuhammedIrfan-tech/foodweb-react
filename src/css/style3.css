@@ -1,0 +1,10 @@
+.menu-card {
+  min-height: 430px;   /* same minimum height for all cards */
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-img {
+  height: 200px;       /* same image height */
+  object-fit: cover;
+}
